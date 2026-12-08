@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>息衡 · 技术支持与常见问题</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --border: rgba(15, 23, 22, 0.08);
+      --text: #141a18;
+      --muted: #52615c;
+      --accent: #138a5b;
+      --accent-soft: rgba(19, 138, 91, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0e0e;
+        --surface: #141a19;
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #f1f5f3;
+        --muted: #9eb0a9;
+        --accent: #8fe6b3;
+        --accent-soft: rgba(143, 230, 179, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+      font-size: 13px; font-weight: 600; letter-spacing: 0.5px;
+    }
+    .lang {
+      font-size: 13px; font-weight: 600; color: var(--accent);
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    h1 { margin: 18px 0 8px; font-size: 32px; line-height: 1.25; letter-spacing: -0.5px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 14px; font-size: 19px; line-height: 1.4; }
+    details {
+      border-top: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    details:first-of-type { border-top: 0; padding-top: 4px; }
+    details:last-of-type { padding-bottom: 0; }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 15.5px;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: "+ ";
+      color: var(--accent);
+      font-weight: 700;
+    }
+    details[open] summary::before { content: "− "; }
+    details p { margin: 10px 0 0; font-size: 14.5px; color: var(--muted); }
+    p { margin: 0 0 10px; font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    .steps { margin: 0; padding-left: 20px; font-size: 15px; }
+    .steps li { margin-bottom: 8px; }
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 13px; color: var(--muted);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <div class="brand">息衡 Xiheng</div>
+      <a class="lang" href="en/support.html" hreflang="en">English</a>
+    </div>
+    <h1>技术支持与常见问题</h1>
+    <p class="meta">适用于息衡 1.0（iOS 17+ / watchOS 10+，需搭配 Apple Watch 使用）</p>
+
+    <section class="card">
+      <h2>快速上手（3 步）</h2>
+      <ol class="steps">
+        <li>在 iPhone 打开息衡，点击<strong>「连接 Apple 健康」</strong>并开启心率、HRV、睡眠、步数与运动读取权限。</li>
+        <li>在配对的 Apple Watch 上打开息衡，同样完成一次健康数据读取授权。</li>
+        <li>长按手表表盘 →「编辑」→「复杂功能」，选择<strong>「息衡 · 压力参考」</strong>或<strong>「息衡 · 运动准备」</strong>即可抬腕查看。</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>常见问题（FAQ）</h2>
+
+      <details open>
+        <summary>为什么打开后压力参考或运动准备度显示“等待样本 / 建立基线中”？</summary>
+        <p>息衡采用个人 28 天滚动基线算法，需至少 14 个有效历史日期才给出相对本人的压力参考分与准备度。如果你此前已佩戴 Apple Watch 超过 14 天，授权后可直接读取历史并出分；如果你刚入手手表或刚开始佩戴睡觉，持续佩戴约 14 天后评分会自动出现。期间你仍可查看 46 项健康指标趋势、睡眠报告与呼吸休息。</p>
+      </details>
+
+      <details>
+        <summary>没有 Apple Watch，只用 iPhone 可以使用吗？</summary>
+        <p>息衡的核心压力参考、夜间恢复 HRV 与运动准备度依赖 Apple Watch 采集的静息 HRV、心率与睡眠分期记录。没有 Apple Watch 时，你可以体验演示模式、呼吸休息、手动手记与生理周期记录，但无法生成手表端压力与恢复参考分。</p>
+      </details>
+
+      <details>
+        <summary>手表表盘数据多久更新一次？为什么有时显示“旧”？</summary>
+        <p>Apple Watch 仅在静止状态下按系统策略间歇采样 HRV，息衡无法强制系统实时采样。当有新的有效静息样本入库时，息衡会尽快计算并请求表盘刷新；实际刷新频率受 watchOS 后台与 WidgetKit 预算调度影响。若最近一次有效样本距今超过 1 小时，界面会醒目标记提醒，点按手表首页的测量时间即可手动补查。</p>
+      </details>
+
+      <details>
+        <summary>开启了“个人记录备份 / 私有目录同步”，我的健康数据会上传吗？</summary>
+        <p>不会。备份和私有目录同步文件（Pulse-Personal-Sync.json）仅包含你在息衡中手动填写的心情/摄入手记、呼吸记录、生理周期与个人资料，绝不包含 Apple 健康（HealthKit）原始数据。</p>
+      </details>
+
+      <details>
+        <summary>如何修改健康数据权限或彻底清除本地数据？</summary>
+        <p>修改权限请前往 iPhone「设置 → 隐私与安全性 → 健康 → 息衡」。清除本机缓存请前往应用内「设置 → 隐私与数据 → 清除此设备的摘要与手记缓存」。</p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>联系技术支持</h2>
+      <p>如遇到数据异常、表盘同步问题或有功能建议，欢迎发送邮件至：</p>
+      <p>技术支持邮箱：<a href="mailto:522296249@qq.com">522296249@qq.com</a></p>
+      <p style="color: var(--muted); font-size: 13.5px;">来信时建议附带你的 iPhone / Apple Watch 型号、系统版本及问题描述（无需发送个人敏感健康数据）。</p>
+    </section>
+
+    <footer>
+      <span>© 2026 息衡 Pulse · 个人健康趋势参考，不用于医疗诊断</span>
+      <span><a href="privacy.html">← 查看隐私政策</a></span>
+    </footer>
+  </main>
+</body>
+</html>

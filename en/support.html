@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xiheng · Support &amp; FAQ</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --border: rgba(15, 23, 22, 0.08);
+      --text: #141a18;
+      --muted: #52615c;
+      --accent: #138a5b;
+      --accent-soft: rgba(19, 138, 91, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0e0e;
+        --surface: #141a19;
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #f1f5f3;
+        --muted: #9eb0a9;
+        --accent: #8fe6b3;
+        --accent-soft: rgba(143, 230, 179, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+      font-size: 13px; font-weight: 600; letter-spacing: 0.4px;
+    }
+    .lang {
+      font-size: 13px; font-weight: 600; color: var(--accent);
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    h1 { margin: 18px 0 8px; font-size: 32px; line-height: 1.25; letter-spacing: -0.4px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 14px; font-size: 19px; line-height: 1.4; }
+    details {
+      border-top: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    details:first-of-type { border-top: 0; padding-top: 4px; }
+    details:last-of-type { padding-bottom: 0; }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 15.5px;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: "+ ";
+      color: var(--accent);
+      font-weight: 700;
+    }
+    details[open] summary::before { content: "− "; }
+    details p { margin: 10px 0 0; font-size: 14.5px; color: var(--muted); }
+    p { margin: 0 0 10px; font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    .steps { margin: 0; padding-left: 20px; font-size: 15px; }
+    .steps li { margin-bottom: 8px; }
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 13px; color: var(--muted);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <div class="brand">Xiheng</div>
+      <a class="lang" href="../support.html" hreflang="zh-CN">简体中文</a>
+    </div>
+    <h1>Support &amp; FAQ</h1>
+    <p class="meta">For Xiheng 1.0 (iOS 17+ / watchOS 10+, requires Apple Watch for core scores)</p>
+
+    <section class="card">
+      <h2>Quick Start (3 Steps)</h2>
+      <ol class="steps">
+        <li>Open Xiheng on your iPhone, tap <strong>Connect Apple Health</strong>, and allow read access to heart rate, HRV, sleep, steps, and workouts.</li>
+        <li>Open Xiheng on your paired Apple Watch and complete Health read authorization on the watch as well.</li>
+        <li>Touch and hold your watch face → <em>Edit</em> → <em>Complications</em>, then select <strong>Xiheng Stress</strong> or <strong>Xiheng Readiness</strong> for glanceable status on your wrist.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <details open>
+        <summary>Why do Stress Reference or Workout Readiness show "Waiting for samples / Building baseline"?</summary>
+        <p>Xiheng uses a rolling 28-day personal baseline and requires at least 14 valid history days before computing personalized scores. If you have worn your Apple Watch for more than 14 days, scores appear as soon as you grant Health access. If your watch is new or you just started wearing it during sleep, scores will appear automatically after about 14 days of wear. Meanwhile, you can still explore all 46 health metric trends, sleep reports, and guided breathing.</p>
+      </details>
+
+      <details>
+        <summary>Can I use Xiheng on iPhone without an Apple Watch?</summary>
+        <p>Core stress reference, overnight recovery HRV, and workout readiness rely on resting HRV, heart rate, and sleep stages recorded by Apple Watch. Without an Apple Watch, you can still explore Demo Mode, guided breathing, manual logs, and cycle notes, but watch-based stress and recovery scores require Apple Watch data.</p>
+      </details>
+
+      <details>
+        <summary>How often do watch face complications refresh, and why does it sometimes show "Stale"?</summary>
+        <p>Apple Watch records HRV intermittently at rest according to watchOS system policies; third-party apps cannot force real-time sampling. Whenever a new valid resting sample arrives, Xiheng recalculates and requests a complication refresh within watchOS WidgetKit budgets. If the latest valid sample is over 1 hour old, the screen flags it clearly—tap the timestamp on the watch summary screen to refresh manually.</p>
+      </details>
+
+      <details>
+        <summary>If I enable Personal Logs Backup or Private Folder Sync, is my Apple Health data uploaded?</summary>
+        <p>No. The backup and folder sync file (<code>Pulse-Personal-Sync.json</code>) only stores entries you manually logged inside Xiheng (mood/intake logs, breathing sessions, cycle entries, and profile preferences). It never contains any raw Apple Health (HealthKit) data.</p>
+      </details>
+
+      <details>
+        <summary>How do I change Health permissions or clear local app data?</summary>
+        <p>To adjust permissions, go to iPhone <em>Settings → Privacy &amp; Security → Health → Xiheng</em>. To clear local caches, open Xiheng and go to <em>Settings → Privacy &amp; Data → Clear summary &amp; log cache on this device</em>.</p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Contact Support</h2>
+      <p>If you run into unexpected readings, watch sync issues, or have suggestions, feel free to email us:</p>
+      <p>Support Email: <a href="mailto:522296249@qq.com">522296249@qq.com</a></p>
+      <p style="color: var(--muted); font-size: 13.5px;">Please include your iPhone / Apple Watch model, iOS / watchOS version, and a short description of the issue (no need to send sensitive personal health records).</p>
+    </section>
+
+    <footer>
+      <span>© 2026 Xiheng · General wellness trend reference only; not for medical diagnosis</span>
+      <span><a href="privacy.html">← Privacy Policy</a></span>
+    </footer>
+  </main>
+</body>
+</html>

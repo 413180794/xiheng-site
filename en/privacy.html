@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xiheng · Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --border: rgba(15, 23, 22, 0.08);
+      --text: #141a18;
+      --muted: #52615c;
+      --accent: #138a5b;
+      --accent-soft: rgba(19, 138, 91, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0e0e;
+        --surface: #141a19;
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #f1f5f3;
+        --muted: #9eb0a9;
+        --accent: #8fe6b3;
+        --accent-soft: rgba(143, 230, 179, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+      font-size: 13px; font-weight: 600; letter-spacing: 0.4px;
+    }
+    .lang {
+      font-size: 13px; font-weight: 600; color: var(--accent);
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    h1 { margin: 18px 0 8px; font-size: 32px; line-height: 1.25; letter-spacing: -0.4px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 12px; font-size: 19px; line-height: 1.4; }
+    p, li { margin: 0 0 10px; font-size: 15px; color: var(--text); }
+    p:last-child, li:last-child { margin-bottom: 0; }
+    ul { margin: 0; padding-left: 20px; }
+    .highlight {
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 13px; color: var(--muted);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <div class="brand">Xiheng</div>
+      <a class="lang" href="../privacy.html" hreflang="zh-CN">简体中文</a>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 7, 2026 &nbsp;|&nbsp; Applies to: Xiheng (iOS / watchOS)</p>
+
+    <section class="card">
+      <h2>Core Commitment</h2>
+      <p class="highlight">Xiheng is built around local-first privacy: no user accounts, no developer cloud servers, no ads, and no third-party analytics or tracking SDKs. All Apple Health data and personal entries are processed locally on your device.</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Data We Read and How It Is Used</h2>
+      <ul>
+        <li><strong>Apple Health (HealthKit) Data (Read-Only)</strong>: Only after you grant permission, Xiheng reads the metrics you approve from Apple Health—such as heart rate, heart rate variability (SDNN / RMSSD), resting heart rate, sleep stages, step count, workouts, cardio fitness (VO₂ max), environmental audio exposure, and time in daylight—to calculate your personal baseline, stress reference, overnight recovery HRV, workout readiness, and trend charts locally on your iPhone and paired Apple Watch. Xiheng never writes data to Apple Health.</li>
+        <li><strong>Local Personal Logs</strong>: Entries you manually add inside the app—including mood, fatigue, soreness, water, caffeine, breathing sessions, cycle logs, and optional age/max heart rate references—are stored only inside your device's local app container and App Group cache.</li>
+        <li><strong>Local Notifications (Optional)</strong>: Only if you enable high-stress rest reminders will the app request notification permission. Alerts are scheduled locally on your device without any remote push server.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Storage, Sync, and Backup Boundaries</h2>
+      <ul>
+        <li><strong>No Server Collection</strong>: The developer operates no backend servers that collect user health data and cannot view, access, or analyze your personal information.</li>
+        <li><strong>Paired Device Sync</strong>: Your iPhone and paired Apple Watch exchange local summaries and recent manual logs directly over Apple's native WatchConnectivity channel.</li>
+        <li><strong>Manual Backup &amp; Private Folder Sync (Excludes HealthKit Data)</strong>: In <em>Settings → Personal Logs Backup</em>, you may export a JSON backup or choose a private folder of your own (such as a local folder or personal iCloud Drive folder) for sync. <strong>That backup/sync file contains only your manually entered logs, breathing sessions, cycle notes, and profile settings—never any data read from Apple Health (HealthKit).</strong></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. What We Never Do</h2>
+      <ul>
+        <li>We never use HealthKit or any health data for advertising, marketing, profiling, or data mining.</li>
+        <li>We never sell, rent, or share your health data with data brokers, ad networks, or third parties.</li>
+        <li>We never upload HealthKit data to developer servers or write HealthKit data to iCloud.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Your Control and Data Deletion</h2>
+      <ul>
+        <li><strong>Permissions</strong>: You can revoke individual or all Health permissions at any time in iPhone <em>Settings → Privacy &amp; Security → Health → Xiheng</em>.</li>
+        <li><strong>Deleting Local Data</strong>: You can clear local caches anytime via <em>Settings → Privacy &amp; Data → Clear summary &amp; log cache on this device</em>, or uninstall the app to remove all local app data. Any backup file you manually exported to a folder you selected remains under your own control.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. General Wellness &amp; Non-Medical Notice</h2>
+      <p>All metrics, charts, and reference scores presented in Xiheng are strictly for general wellness and personal lifestyle reference. Xiheng is not a medical device, does not provide medical advice, and is not intended to diagnose, treat, cure, or prevent any disease or medical condition. Please consult a qualified healthcare professional before making any medical decisions.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. Policy Updates &amp; Contact</h2>
+      <p>If this Privacy Policy changes materially, we will update the effective date and notice on this page. If you have any privacy questions, please contact the developer at:</p>
+      <p>Contact Email: <a href="mailto:522296249@qq.com">522296249@qq.com</a></p>
+    </section>
+
+    <footer>
+      <span>© 2026 Xiheng</span>
+      <span><a href="support.html">Support &amp; FAQ →</a></span>
+    </footer>
+  </main>
+</body>
+</html>
